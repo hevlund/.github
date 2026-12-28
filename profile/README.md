@@ -13,7 +13,7 @@ Hevlund is in a free open beta. Sign up at [hevlund.com](https://hevlund.com), c
 
 ## How it works
 
-1. **Connect, read-only.** Install the [Hevlund GitHub App](https://github.com/apps/hevlund) on only the repositories you select. It requests two permissions: Contents (read) and Metadata (read).
+1. **Connect, read-only.** Install the [Hevlund GitHub App](https://github.com/apps/hevlund) on only the repositories you select. It requests read-only access: Contents and Metadata of those repositories and, for sign-in, your email address.
 2. **Check against HLRS.** Hevlund runs static analysis against the Hevlund Launch Readiness Standard (HLRS), a versioned standard whose checks reference OWASP and CWE.
 3. **Read the Launch Report.** Each finding comes with a fix prompt. Every push triggers a re-scan, and a verification page and badge show the latest result.
 
