@@ -9,11 +9,11 @@ Hevlund checks applications built with AI coding tools before they reach real us
 
 ## Status
 
-Hevlund is in private beta, by invitation only. To ask for an invitation, email [hello@hevlund.com](mailto:hello@hevlund.com). The public launch comes later, together with [hevlund.com](https://hevlund.com).
+Hevlund is in a free open beta. Sign up at [hevlund.com](https://hevlund.com), connect a repository and read your first Launch Report; no payment details are needed. Paid plans start with the launch, and what each one includes is on the [pricing page](https://hevlund.com/pricing).
 
 ## How it works
 
-1. **Connect, read-only.** Once invited, install the [Hevlund GitHub App](https://github.com/apps/hevlund) on only the repositories you select. It requests two permissions: Contents (read) and Metadata (read).
+1. **Connect, read-only.** Install the [Hevlund GitHub App](https://github.com/apps/hevlund) on only the repositories you select. It requests read-only access: Contents and Metadata of those repositories and, for sign-in, your email address.
 2. **Check against HLRS.** Hevlund runs static analysis against the Hevlund Launch Readiness Standard (HLRS), a versioned standard whose checks reference OWASP and CWE.
 3. **Read the Launch Report.** Each finding comes with a fix prompt. Every push triggers a re-scan, and a verification page and badge show the latest result.
 
@@ -24,6 +24,13 @@ Hevlund is in private beta, by invitation only. To ask for an invitation, email 
 - **No model training.** Your code is never used to train models, and it is never sent to a language model unless you explicitly opt in.
 - **Deterministic scoring.** The same code checked against the same HLRS version gets the same score.
 - **Nothing held back.** Every finding is shown in full on every plan.
+
+## Learn more
+
+- [Every check, with what it cannot detect](https://hevlund.com/checks)
+- [What an automated code scan cannot find](https://hevlund.com/guides/what-a-code-scan-cannot-find)
+- [Is it safe to connect a private repository to a tool?](https://hevlund.com/guides/connect-private-repository-safely)
+- [Documentation](https://hevlund.com/docs) and [service status](https://status.hevlund.com)
 
 ## Security
 
